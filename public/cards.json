@@ -12633,7 +12633,10 @@
   "block": "5",
   "legalBlock": "5",
   "ban": null,
-  "bannedWith": [],
+  "bannedWith": [
+   "OP13-001",
+   "OP01-002"
+  ],
   "set": "EB05",
   "setName": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
   "notes": "",
@@ -12665,7 +12668,10 @@
   "block": "5",
   "legalBlock": "5",
   "ban": null,
-  "bannedWith": [],
+  "bannedWith": [
+   "OP13-001",
+   "OP01-002"
+  ],
   "set": "EB05",
   "setName": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
   "notes": "",
@@ -15384,7 +15390,9 @@
   "block": "1",
   "legalBlock": "1",
   "ban": null,
-  "bannedWith": [],
+  "bannedWith": [
+   "EB05-001"
+  ],
   "set": "OP01",
   "setName": "BOOSTER PACK -ROMANCE DAWN- [OP-01]",
   "notes": "Errata Card",
@@ -15417,7 +15425,9 @@
   "block": "1",
   "legalBlock": "1",
   "ban": null,
-  "bannedWith": [],
+  "bannedWith": [
+   "EB05-001"
+  ],
   "set": "OP01",
   "setName": "BOOSTER PACK -ROMANCE DAWN- [OP-01]",
   "notes": "Errata Card",
@@ -98986,7 +98996,9 @@
   "block": "4",
   "legalBlock": "4",
   "ban": null,
-  "bannedWith": [],
+  "bannedWith": [
+   "EB05-001"
+  ],
   "set": "OP13",
   "setName": "BOOSTER PACK -CARRYING ON HIS WILL- [OP-13]",
   "notes": "",
@@ -99019,7 +99031,9 @@
   "block": "4",
   "legalBlock": "4",
   "ban": null,
-  "bannedWith": [],
+  "bannedWith": [
+   "EB05-001"
+  ],
   "set": "OP13",
   "setName": "BOOSTER PACK -CARRYING ON HIS WILL- [OP-13]",
   "notes": "",
